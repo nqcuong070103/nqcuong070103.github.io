@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Cá Nhân | Nhập môn Công Nghệ Số & A.I</title>
+    <meta name="description" content="Portfolio cá nhân tổng hợp các bài tập và kiến thức từ môn học.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./favicon.png" type="image/png">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">My<span>Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Giới Thiệu</a></li>
+                <li><a href="#projects" class="nav-link">Dự Án</a></li>
+                <li><a href="#summary" class="nav-link">Tổng Kết</a></li>
+            </ul>
+            <div class="nav-actions">
+                <label class="theme-switch" for="theme-toggle-checkbox" title="Chuyển chế độ Sáng/Tối">
+                    <input type="checkbox" id="theme-toggle-checkbox">
+                    <div class="slider round">
+                        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </div>
+                </label>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Introduction Section -->
+    <section id="home" class="section hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2 class="subtitle">Xin chào, tôi là</h2>
+                <h1 class="title">Nguyễn Quốc <span class="gradient-text">Cường</span></h1>
+                <p class="description">
+                    Chào mừng bạn đến với Portfolio cá nhân của tôi. Tôi hiện là sinh viên ngành Công nghệ Thông tin (CNTT) tại Trường Đại học Công nghệ - Đại học Quốc gia Hà Nội (UET - VNU). Đây là nơi tôi tổng hợp và hệ thống hóa lại các bài tập, kiến thức, và kỹ năng đã học được trong suốt môn học <strong>Nhập môn Công Nghệ Số & A.I</strong>.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3>25020051</h3>
+                        <p>Mã sinh viên</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>06</h3>
+                        <p>Bài tập chính</p>
+                    </div>
+                </div>
+                <a href="#projects" class="btn primary-btn">Xem Dự Án Của Tôi</a>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- Avatar image with glowing blobs behind it -->
+                    <div class="blob blob-1"></div>
+                    <div class="blob blob-2"></div>
+                    <div class="avatar-container">
+                        <img src="./assets/avatar.jpg" alt="Avatar của Nguyễn Quốc Cường" class="avatar-img" onerror="this.src='https://ui-avatars.com/api/?name=Quoc+Cuong&background=0D8ABC&color=fff&size=300'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Orientation Section (Bento Box Style) -->
+    <section id="orientation" class="section orientation" style="min-height: auto; padding-top: 50px;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 2.5rem;">
+                <h2><span class="gradient-text">Định Hướng</span> Nghề Nghiệp</h2>
+                <p>Hành trình phát triển và mục tiêu dài hạn</p>
+            </div>
+            
+            <div class="bento-grid">
+                <!-- Main Goal -->
+                <div class="bento-item bento-main">
+                    <div class="bento-icon" style="background: rgba(244, 63, 94, 0.1); border-color: rgba(244, 63, 94, 0.2);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                    </div>
+                    <h3>Tầm nhìn & Mục tiêu</h3>
+                    <p>Trở thành <strong>A.I Engineer</strong> chuyên sâu, vững chắc thuật toán và tối ưu hóa các mô hình học máy để giải quyết vấn đề thực tế.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Machine Learning</span>
+                        <span class="tech-tag">Deep Learning</span>
+                        <span class="tech-tag">NLP</span>
+                        <span class="tech-tag">Computer Vision</span>
+                    </div>
+                </div>
+
+                <!-- Portfolio Goal -->
+                <div class="bento-item bento-portfolio">
+                    <div class="bento-icon" style="background: rgba(59, 130, 246, 0.1); border-color: rgba(59, 130, 246, 0.2);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.93a2 2 0 0 1-1.66-.9l-.82-1.2A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13c0 1.1.9 2 2 2Z"/></svg>
+                    </div>
+                    <h3>Mục tiêu Portfolio</h3>
+                    <p>Hệ thống hóa sản phẩm, ghi nhận tiến bộ cá nhân và chia sẻ kinh nghiệm học tập.</p>
+                </div>
+
+                <!-- Approach -->
+                <div class="bento-item bento-approach">
+                    <div class="bento-icon" style="background: rgba(168, 85, 247, 0.1); border-color: rgba(168, 85, 247, 0.2);">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+                    </div>
+                    <h3>Cách tiếp cận</h3>
+                    <p>Học đi đôi với hành, kiểm chứng qua dự án thực tế và phát triển tư duy dữ liệu.</p>
+                </div>
+
+                <!-- Skills -->
+                <div class="bento-item bento-skills">
+                    <h3>Năng lực cốt lõi</h3>
+                    <div class="skills-list">
+                        <div class="skill-row">
+                            <div class="skill-name"><span class="dot"></span> AI Models & Algorithms</div>
+                            <div class="skill-line"><div class="skill-line-fill" style="width: 85%;"></div></div>
+                            <div class="skill-pct">85%</div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-name"><span class="dot"></span> Cấu trúc dữ liệu (DSA)</div>
+                            <div class="skill-line"><div class="skill-line-fill" style="width: 76%;"></div></div>
+                            <div class="skill-pct">76%</div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-name"><span class="dot"></span> Data Processing</div>
+                            <div class="skill-line"><div class="skill-line-fill" style="width: 82%;"></div></div>
+                            <div class="skill-pct">82%</div>
+                        </div>
+                        <div class="skill-row">
+                            <div class="skill-name"><span class="dot"></span> Prompt Engineering</div>
+                            <div class="skill-line"><div class="skill-line-fill" style="width: 88%;"></div></div>
+                            <div class="skill-pct">88%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Các Dự Án & <span class="gradient-text">Bài Tập</span></h2>
+                <p>Tổng hợp 6 bài tập thành phần thể hiện quá trình rèn luyện kỹ năng từ cơ bản đến nâng cao.</p>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card card-topic-1">
+                    <div class="card-header">
+                        <span class="week-badge">Bài 1</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Máy tính và các thiết bị ngoại vi</h3>
+                        <p class="project-desc">Thao tác cơ bản với tập tin và thư mục. Trình bày cấu trúc thư mục tối ưu và quy tắc đặt tên tập tin đã thiết lập.</p>
+                        <div class="tags">
+                            <span>Thao tác file</span>
+                            <span>Tổ chức</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="./Bai tap tuan 1.pdf" class="btn primary-btn" target="_blank">Xem File (.pdf)</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card card-topic-2">
+                    <div class="card-header">
+                        <span class="week-badge">Bài 2</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Khai thác dữ liệu và thông tin</h3>
+                        <p class="project-desc">Tìm kiếm và đánh giá thông tin học thuật. Trình bày kết quả tìm kiếm bằng các toán tử nâng cao và đánh giá nguồn tin.</p>
+                        <div class="tags">
+                            <span>Tìm kiếm nâng cao</span>
+                            <span>Đánh giá tin</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="./Bai tap tuan 2.pdf" class="btn primary-btn" target="_blank">Xem File (.pdf)</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card card-topic-3">
+                    <div class="card-header">
+                        <span class="week-badge">Bài 3</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Tổng quan về trí tuệ nhân tạo</h3>
+                        <p class="project-desc">Viết Prompt hiệu quả cho các tác vụ học tập. So sánh giữa prompt ban đầu, prompt cải tiến và kết quả sinh ra từ AI.</p>
+                        <div class="tags">
+                            <span>Prompt Engineering</span>
+                            <span>AI</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="./Bai tap tuan 3.pdf" class="btn primary-btn" target="_blank">Xem File (.pdf)</a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card card-topic-4">
+                    <div class="card-header">
+                        <span class="week-badge">Bài 4</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Giao tiếp & hợp tác trong môi trường số</h3>
+                        <p class="project-desc">Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm. Trình bày minh chứng quản lý dự án và phối hợp trực tuyến.</p>
+                        <div class="tags">
+                            <span>Làm việc nhóm</span>
+                            <span>Công cụ trực tuyến</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="./Bai tap tuan 4.pdf" class="btn primary-btn" target="_blank">Xem File (.pdf)</a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card card-topic-5">
+                    <div class="card-header">
+                        <span class="week-badge">Bài 5</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Sáng tạo nội dung số</h3>
+                        <p class="project-desc">Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung. Trưng bày sản phẩm nội dung hoàn thiện được AI hỗ trợ.</p>
+                        <div class="tags">
+                            <span>Generative AI</span>
+                            <span>Sáng tạo</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="./Bai tap tuan 5.pdf" class="btn primary-btn" target="_blank">Xem File (.pdf)</a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card card-topic-6">
+                    <div class="card-header">
+                        <span class="week-badge">Bài 6</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>An toàn & liêm chính học thuật</h3>
+                        <p class="project-desc">Sử dụng AI có trách nhiệm trong học tập và nghiên cứu. Trình bày bộ nguyên tắc cá nhân dựa trên các nghiên cứu đã thực hiện.</p>
+                        <div class="tags">
+                            <span>Đạo đức AI</span>
+                            <span>Liêm chính</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="./Bai tap tuan 6.pdf" class="btn primary-btn" target="_blank">Xem File (.pdf)</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summary Section -->
+    <section id="summary" class="section summary">
+        <div class="container">
+            <div class="glass-panel summary-panel" style="padding: 3rem;">
+                <div class="summary-header" style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem;">
+                    <div class="summary-title-area" style="max-width: 600px;">
+                        <h2 style="display: flex; align-items: center; gap: 0.8rem;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                            Sự phát triển năng lực số của bản thân
+                        </h2>
+                        <p style="color: var(--text-muted); margin-top: 0.5rem;">So sánh mức độ thành thạo và tự tin trong các kỹ năng số cốt lõi trước và sau khi hoàn thành học phần. Nhấn nút bên dưới để thấy sự thay đổi.</p>
+                    </div>
+                    <div class="toggle-switch" style="display: flex; background: var(--bg-color); border-radius: 30px; padding: 5px; border: 1px solid var(--card-border);">
+                        <button id="btn-before" class="toggle-btn active" style="padding: 0.5rem 1.5rem; border-radius: 25px; border: none; background: var(--card-bg); color: var(--text-color); cursor: pointer; transition: 0.3s; font-weight: 600;">Trước môn học</button>
+                        <button id="btn-after" class="toggle-btn" style="padding: 0.5rem 1.5rem; border-radius: 25px; border: none; background: transparent; color: var(--text-muted); cursor: pointer; transition: 0.3s; font-weight: 600;">Sau môn học</button>
+                    </div>
+                </div>
+
+                <div class="competency-list" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                    <!-- Item 1 -->
+                    <div class="competency-item" style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); border-radius: 12px;">
+                        <div class="comp-icon" style="color: var(--primary-color); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(59,130,246,0.1); border-radius: 12px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/></svg>
+                        </div>
+                        <div class="comp-info" style="flex: 2;">
+                            <h4 style="margin-bottom: 0.3rem;">Sử dụng AI hỗ trợ học tập (AI Prompting)</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Kỹ năng thiết kế câu lệnh hiệu quả (System, User Prompts, Few-shot), khai thác mô hình LLM.</p>
+                        </div>
+                        <div class="comp-progress" style="flex: 2;">
+                            <div class="progress-header" style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+                                <span>Độ tự tin</span>
+                                <span class="progress-val" data-before="30%" data-after="90%" style="font-weight: 600; color: var(--text-color);">30%</span>
+                            </div>
+                            <div class="progress-bar-bg" style="width: 100%; height: 8px; background: var(--card-border); border-radius: 4px; overflow: hidden;">
+                                <div class="progress-fill" data-before="30%" data-after="90%" style="width: 30%; height: 100%; background: var(--primary-color); border-radius: 4px; transition: width 0.8s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="comp-desc" data-before="Bắt đầu với kiến thức căn bản, chưa hệ thống hóa." data-after="Thành thạo viết prompt, ứng dụng AI linh hoạt vào nhiều tác vụ thực tế." style="flex: 1.5; font-size: 0.9rem; color: var(--text-muted); padding-left: 1.5rem; border-left: 1px solid var(--card-border);">
+                            Bắt đầu với kiến thức căn bản, chưa hệ thống hóa.
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="competency-item" style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); border-radius: 12px;">
+                        <div class="comp-icon" style="color: var(--primary-color); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(59,130,246,0.1); border-radius: 12px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+                        </div>
+                        <div class="comp-info" style="flex: 2;">
+                            <h4 style="margin-bottom: 0.3rem;">Khai thác & Xử lý dữ liệu (Data Literacy)</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Kỹ năng tìm kiếm nâng cao, lọc thông tin số, khai thác và xử lý dữ liệu khoa học.</p>
+                        </div>
+                        <div class="comp-progress" style="flex: 2;">
+                            <div class="progress-header" style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+                                <span>Độ tự tin</span>
+                                <span class="progress-val" data-before="40%" data-after="85%" style="font-weight: 600; color: var(--text-color);">40%</span>
+                            </div>
+                            <div class="progress-bar-bg" style="width: 100%; height: 8px; background: var(--card-border); border-radius: 4px; overflow: hidden;">
+                                <div class="progress-fill" data-before="40%" data-after="85%" style="width: 40%; height: 100%; background: var(--primary-color); border-radius: 4px; transition: width 0.8s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="comp-desc" data-before="Bắt đầu với kiến thức căn bản, chưa hệ thống hóa." data-after="Khai thác thông tin hiệu quả, phân tích dữ liệu chính xác và logic." style="flex: 1.5; font-size: 0.9rem; color: var(--text-muted); padding-left: 1.5rem; border-left: 1px solid var(--card-border);">
+                            Bắt đầu với kiến thức căn bản, chưa hệ thống hóa.
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="competency-item" style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); border-radius: 12px;">
+                        <div class="comp-icon" style="color: var(--primary-color); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(59,130,246,0.1); border-radius: 12px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2-1 4-2 7-2 2.5 0 4.5 1 6.5 2a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="comp-info" style="flex: 2;">
+                            <h4 style="margin-bottom: 0.3rem;">Bảo mật số & An toàn tài khoản</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Thực hành bảo mật: mật khẩu mạnh, 2FA, nhận diện nguy cơ mã độc, lừa đảo trực tuyến.</p>
+                        </div>
+                        <div class="comp-progress" style="flex: 2;">
+                            <div class="progress-header" style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+                                <span>Độ tự tin</span>
+                                <span class="progress-val" data-before="50%" data-after="95%" style="font-weight: 600; color: var(--text-color);">50%</span>
+                            </div>
+                            <div class="progress-bar-bg" style="width: 100%; height: 8px; background: var(--card-border); border-radius: 4px; overflow: hidden;">
+                                <div class="progress-fill" data-before="50%" data-after="95%" style="width: 50%; height: 100%; background: var(--primary-color); border-radius: 4px; transition: width 0.8s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="comp-desc" data-before="Bắt đầu với kiến thức căn bản, chưa hệ thống hóa." data-after="Nắm vững các biện pháp bảo mật, tự tin bảo vệ an toàn thông tin số." style="flex: 1.5; font-size: 0.9rem; color: var(--text-muted); padding-left: 1.5rem; border-left: 1px solid var(--card-border);">
+                            Bắt đầu với kiến thức căn bản, chưa hệ thống hóa.
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="competency-item" style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); border-radius: 12px;">
+                        <div class="comp-icon" style="color: var(--primary-color); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(59,130,246,0.1); border-radius: 12px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                        </div>
+                        <div class="comp-info" style="flex: 2;">
+                            <h4 style="margin-bottom: 0.3rem;">Tư duy máy tính & Phần cứng</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Hiểu biết phần cứng, kết nối thiết bị ngoại vi và xử lý lỗi kết nối cơ bản.</p>
+                        </div>
+                        <div class="comp-progress" style="flex: 2;">
+                            <div class="progress-header" style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+                                <span>Độ tự tin</span>
+                                <span class="progress-val" data-before="60%" data-after="85%" style="font-weight: 600; color: var(--text-color);">60%</span>
+                            </div>
+                            <div class="progress-bar-bg" style="width: 100%; height: 8px; background: var(--card-border); border-radius: 4px; overflow: hidden;">
+                                <div class="progress-fill" data-before="60%" data-after="85%" style="width: 60%; height: 100%; background: var(--primary-color); border-radius: 4px; transition: width 0.8s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="comp-desc" data-before="Bắt đầu với kiến thức căn bản, chưa hệ thống hóa." data-after="Hiểu sâu về hệ thống máy tính, có khả năng tự khắc phục lỗi phần cứng cơ bản." style="flex: 1.5; font-size: 0.9rem; color: var(--text-muted); padding-left: 1.5rem; border-left: 1px solid var(--card-border);">
+                            Bắt đầu với kiến thức căn bản, chưa hệ thống hóa.
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div class="competency-item" style="display: flex; align-items: center; gap: 1.5rem; padding: 1.5rem; background: rgba(255,255,255,0.02); border: 1px solid var(--card-border); border-radius: 12px;">
+                        <div class="comp-icon" style="color: var(--primary-color); width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; background: rgba(59,130,246,0.1); border-radius: 12px;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></svg>
+                        </div>
+                        <div class="comp-info" style="flex: 2;">
+                            <h4 style="margin-bottom: 0.3rem;">Lập trình & Thiết kế sản phẩm số</h4>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Sử dụng ngôn ngữ lập trình, tư duy thiết kế giao diện UI/UX trực quan.</p>
+                        </div>
+                        <div class="comp-progress" style="flex: 2;">
+                            <div class="progress-header" style="display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+                                <span>Độ tự tin</span>
+                                <span class="progress-val" data-before="45%" data-after="80%" style="font-weight: 600; color: var(--text-color);">45%</span>
+                            </div>
+                            <div class="progress-bar-bg" style="width: 100%; height: 8px; background: var(--card-border); border-radius: 4px; overflow: hidden;">
+                                <div class="progress-fill" data-before="45%" data-after="80%" style="width: 45%; height: 100%; background: var(--primary-color); border-radius: 4px; transition: width 0.8s ease;"></div>
+                            </div>
+                        </div>
+                        <div class="comp-desc" data-before="Bắt đầu với kiến thức căn bản, chưa hệ thống hóa." data-after="Có tư duy lập trình tốt, thiết kế được các sản phẩm số giao diện đẹp, trực quan." style="flex: 1.5; font-size: 0.9rem; color: var(--text-muted); padding-left: 1.5rem; border-left: 1px solid var(--card-border);">
+                            Bắt đầu với kiến thức căn bản, chưa hệ thống hóa.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inline Document Viewer Section -->
+    <section id="doc-viewer-section" class="section" style="display: none; padding-top: 100px; padding-bottom: 20px;">
+        <div class="container" style="max-width: 100%;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h2 id="doc-viewer-title" style="margin: 0; background: rgba(59, 130, 246, 0.1); color: var(--primary-color); padding: 0.6rem 1.5rem; border-radius: 30px; border: 1px solid rgba(59, 130, 246, 0.2); font-size: 1.6rem; display: inline-block;">Nội dung tài liệu</h2>
+                <button id="close-doc-btn" class="btn primary-btn" style="background: #ef4444; box-shadow: none;">Đóng tài liệu & Quay lại</button>
+            </div>
+            <div id="inline-viewer-body" class="glass-panel" style="padding: 0; overflow: hidden; height: 80vh; border-radius: 12px;">
+                <!-- iframe goes here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Portfolio môn Nhập môn Công Nghệ Số & A.I</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.21/mammoth.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
